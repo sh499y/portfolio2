@@ -1,15 +1,13 @@
-import { contact } from "@/data/portfolio";
-
 export default function Contact() {
   return (
     <section id="contact" className="py-12 sm:py-16">
-      <h2 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6">{contact.heading}</h2>
+      <h2 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6">Kontakt</h2>
       <div className="flex flex-col gap-3 text-base sm:text-lg">
-        <a href={`mailto:${contact.email}`} className="text-gray-300 underline">
-          {contact.email}
+        <a href="mailto:pawlaczykblazej@gmail.com" className="text-gray-300 underline">
+          pawlaczykblazej@gmail.com
         </a>
         <a
-          href={contact.github}
+          href="https://github.com/sh499y"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-300 underline"
