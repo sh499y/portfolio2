@@ -4,7 +4,7 @@ import { useGLTF } from '@react-three/drei'
 export function Monitors(props) {
     const { nodes, materials } = useGLTF('/psx_low-poly_televisions.glb')
     return (
-        <group {...props} dispose={null}>
+        <group scale={[5,5,5]} {...props} dispose={null}>
             <group rotation={[-Math.PI / 2, 0, -Math.PI / 2]} scale={0.897}>
                 <group rotation={[Math.PI / 2, 0, 0]} scale={0.01}>
                     <group
