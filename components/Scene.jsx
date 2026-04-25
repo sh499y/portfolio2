@@ -1,0 +1,20 @@
+import React, {useRef, useEffectz} from 'react';
+import {useFrame} from "@react-three/fiber";
+import {Environment, PerspectiveCamera} from "@react-three/drei";
+import gsap from "gsap"
+import { ScrollTrigger } from "gsap/ScrollTrigger"
+
+import { Monitors } from './Monitors';
+
+const Scene = () => {
+    return (
+        <>
+            <PerspectiveCamera fov={45} near={.1} far={1000} makeDefault position={[0, 0, 5]} />
+            <Environment preset="city" />
+            <Monitors />
+            <axesHelper args={[5]} />
+        </>
+    )
+};
+
+export default Scene;

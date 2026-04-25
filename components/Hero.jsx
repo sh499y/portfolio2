@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section id="hero" className="flex flex-col items-center gap-6 py-16 sm:py-20">
       <Image
-        src="/profile.jpg"
+        src="/profile.png"
         alt="Błażej Pawlaczyk"
         width={150}
         height={150}
