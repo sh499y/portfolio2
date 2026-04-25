@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section id="hero" className="flex flex-col items-center gap-6 py-16 sm:py-20">
+    <section id="hero" className="flex flex-col items-center gap-6 py-16 sm:py-20 my-16 sm:my-24 rounded-2xl backdrop-blur-md bg-white/5 border border-white/10 px-6 shadow-lg">
       <Image
         src="/profile.png"
         alt="Błażej Pawlaczyk"

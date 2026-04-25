@@ -25,7 +25,7 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-12 sm:py-16">
+    <section id="projects" className="py-12 sm:py-16 my-16 sm:my-24 rounded-2xl backdrop-blur-md bg-white/5 border border-white/10 px-6 shadow-lg">
       <h2 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6">Projekty</h2>
       <div className="flex flex-col gap-4 sm:gap-6">
         {projects.map((project) => (
