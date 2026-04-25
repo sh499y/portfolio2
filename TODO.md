@@ -8,6 +8,7 @@
 - [ ] Dodanie numeru telefonu w sekcji Kontakt
 - [ ] Poprawa oświetlenia obiektu 3D (światła, cienie, Environment)
 - [ ] Dodanie loading screen (czekanie na załadowanie modelu GLTF)
+- [ ] Zamiana PNG na WEBP
 ## Dodatkowe
 
 - [ ] Dodanie animacji Monitorow
