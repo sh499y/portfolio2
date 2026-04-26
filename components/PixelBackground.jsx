@@ -10,7 +10,7 @@ export default function PixelBackground() {
                 <PixelBlast
                     variant="square"
                     pixelSize={4}
-                    color="#B497CF"
+                    color="#747977"
                     patternScale={5}
                     patternDensity={1}
                     pixelSizeJitter={0}
