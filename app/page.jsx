@@ -8,10 +8,26 @@ import Contact from "@/components/Contact";
 import PixelBackground from "../components/PixelBackground";
 import LoadingScreen from "../components/LoadingScreen";
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Błażej Pawlaczyk",
+  url: "https://www.blazejpawlaczyk.xyz",
+  email: "pawlaczykblazej@gmail.com",
+  jobTitle: "Web Developer",
+  description:
+    "Web Developer z doświadczeniem w React, Next.js, Python i Django. Staże we Włoszech i Hiszpanii.",
+  sameAs: ["https://github.com/sh499y"],
+  knowsAbout: ["React", "Next.js", "JavaScript", "Python", "Django", "Docker"],
+};
 
 export default function Home() {
   return (
       <>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          />
           <LoadingScreen />
           <PixelBackground />
         <main className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
