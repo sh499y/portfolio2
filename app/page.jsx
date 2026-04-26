@@ -7,6 +7,7 @@ import Github from "@/components/Github";
 import Contact from "@/components/Contact";
 import PixelBackground from "../components/PixelBackground";
 import LoadingScreen from "../components/LoadingScreen";
+import LanguageSwitcher from "../components/LanguageSwitcher";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -29,6 +30,7 @@ export default function Home() {
             dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
           />
           <LoadingScreen />
+          <LanguageSwitcher />
           <PixelBackground />
         <main className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
             <Hero />

@@ -1,6 +1,7 @@
 import { Geist, Jersey_25 } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
+import { LanguageProvider } from "@/contexts/LanguageContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -79,7 +80,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="pl" className={`${geistSans.variable} ${jersey25.variable} scroll-smooth`}>
       <body className="bg-black text-white font-sans min-h-screen">
-        {children}
+        <LanguageProvider>
+          {children}
+        </LanguageProvider>
         <Analytics />
       </body>
     </html>
