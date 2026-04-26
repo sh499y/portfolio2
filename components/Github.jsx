@@ -15,7 +15,7 @@ export default function Github() {
                 href="https://github.com/sh499y"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block mt-6 sm:mt-8 text-gray-400 underline"
+                className="inline-block mt-6 sm:mt-8 backdrop-blur-sm bg-white/10 border border-white/20 rounded-2xl px-6 py-3 text-white hover:bg-white/20 hover:border-white/40 transition-all duration-300 ring-1 ring-inset ring-white/10"
             >
                 Zobacz więcej na GitHub →
             </a>
