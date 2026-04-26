@@ -10,7 +10,8 @@ const Scene = () => {
     return (
         <>
             <PerspectiveCamera fov={45} near={.1} far={1000} makeDefault position={[0, 3, 20]} />
-            <Environment preset="city" />
+            {/*KONTROLA OSWIETLENIA*/}
+            <directionalLight position={[5, 5, 5]} intensity={1} color="#7aa184" />
             <Monitors />
             <axesHelper args={[5]} />
         </>
