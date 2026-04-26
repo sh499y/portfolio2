@@ -10,7 +10,7 @@ import Scene from './Scene'
 export default function Background() {
     return (
         <div style={{ position: 'fixed', top: 0, left: 0, width: '100vw', height: '100vh', zIndex: -1 }}>
-            <Canvas style={{height: '100vh', width: '100vw'}}>
+            <Canvas gl={{ alpha: true }} style={{height: '100vh', width: '100vw'}}>
                 <Scene />
             </Canvas>
         </div>

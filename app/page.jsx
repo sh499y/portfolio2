@@ -5,21 +5,23 @@ import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import Github from "@/components/Github";
 import Contact from "@/components/Contact";
-
-
+import PixelBackground from "../components/PixelBackground";
 
 
 export default function Home() {
   return (
-    <main className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <Hero />
-        <About />
-        <Skills />
-        <Projects />
-        <Github />
-        <Contact />
-        <Background />
+      <>
+          <PixelBackground />
+        <main className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+            <Hero />
+            <About />
+            <Skills />
+            <Projects />
+            <Github />
+            <Contact />
+            <Background />
 
-    </main>
+        </main>
+      </>
   );
 }
