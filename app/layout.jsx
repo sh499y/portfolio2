@@ -14,7 +14,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="pl" className={`${geistSans.variable}`}>
+    <html lang="pl" className={`${geistSans.variable} scroll-smooth`}>
       <body className="bg-black text-white font-sans min-h-screen">
         {children}
         <Analytics />
