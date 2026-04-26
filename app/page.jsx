@@ -33,6 +33,7 @@ export default function Home() {
           <LanguageSwitcher />
           <PixelBackground />
         <main className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+            <div className="h-screen" />
             <Hero />
             <About />
             <Skills />
