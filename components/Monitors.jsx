@@ -1,10 +1,31 @@
-import React, { useRef } from 'react'
+import React, { useRef, useEffect } from 'react'
 import { useGLTF } from '@react-three/drei'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+
+gsap.registerPlugin(ScrollTrigger)
 
 export function Monitors(props) {
     const { nodes, materials } = useGLTF('/psx_low-poly_televisions.glb')
+    const groupRef = useRef()
+
+    useEffect(() => {
+        if (!groupRef.current) return
+
+        // obrót o 45° po osi X przy scrollowaniu
+        gsap.to(groupRef.current.rotation, {
+            x: Math.PI / 4,
+            scrollTrigger: {
+                trigger: document.body,
+                start: 'top top',
+                end: 'bottom bottom',
+                scrub: true,
+            }
+        })
+    }, [])
+
     return (
-        <group scale={[5,5,5]} {...props} dispose={null}>
+        <group ref={groupRef} scale={[5,5,5]} {...props} dispose={null}>
             <group rotation={[-Math.PI / 2, 0, -Math.PI / 2]} scale={0.897}>
                 <group rotation={[Math.PI / 2, 0, 0]} scale={0.01}>
                     <group
