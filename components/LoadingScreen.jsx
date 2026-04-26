@@ -27,11 +27,11 @@ export default function LoadingScreen() {
                 <p className="text-white/60 text-sm tracking-widest uppercase">Loading</p>
                 <div className="w-48 h-1 rounded-full bg-white/10 overflow-hidden">
                     <div
-                        className="h-full bg-[#86f7a2] rounded-full transition-all duration-300"
+                        className="h-full bg-[#f2f5f3] rounded-full transition-all duration-300"
                         style={{ width: `${progress}%` }}
                     />
                 </div>
-                <p className="text-[#86f7a2] text-2xl font-bold">{Math.round(progress)}%</p>
+                <p className="text-2xl font-bold">{Math.round(progress)}%</p>
             </div>
         </div>
     )

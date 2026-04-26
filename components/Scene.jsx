@@ -11,7 +11,7 @@ const Scene = () => {
         <>
             <PerspectiveCamera fov={45} near={.1} far={1000} makeDefault position={[0.4, 4, 20]} />
             {/*KONTROLA OSWIETLENIA*/}
-            <directionalLight position={[5, 5, 5]} intensity={1} color="#7aa184" />
+            <directionalLight position={[5, 5, 5]} intensity={1} color="#616964" />
             <Monitors />
             {/*<axesHelper args={[5]} />*/}
         </>
