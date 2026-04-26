@@ -9,11 +9,11 @@ import { Monitors } from './Monitors';
 const Scene = () => {
     return (
         <>
-            <PerspectiveCamera fov={45} near={.1} far={1000} makeDefault position={[0, 3, 20]} />
+            <PerspectiveCamera fov={45} near={.1} far={1000} makeDefault position={[0.4, 4, 20]} />
             {/*KONTROLA OSWIETLENIA*/}
             <directionalLight position={[5, 5, 5]} intensity={1} color="#7aa184" />
             <Monitors />
-            <axesHelper args={[5]} />
+            {/*<axesHelper args={[5]} />*/}
         </>
     )
 };
