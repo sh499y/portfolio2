@@ -1,8 +1,5 @@
-import React, {useRef, useEffectz} from 'react';
-import {useFrame} from "@react-three/fiber";
-import {Environment, PerspectiveCamera} from "@react-three/drei";
-import gsap from "gsap"
-import { ScrollTrigger } from "gsap/ScrollTrigger"
+import React from 'react';
+import {PerspectiveCamera} from "@react-three/drei";
 
 import { Monitors } from './Monitors';
 

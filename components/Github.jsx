@@ -15,7 +15,7 @@ export default function Github() {
                 height={150}
                 className="rounded-full w-28 h-28 sm:w-[150px] sm:h-[150px] object-cover"
             />
-            <h1 className="text-3xl sm:text-4xl font-bold">sh499y</h1>
+            <h2 className="text-3xl sm:text-4xl font-bold">sh499y</h2>
             <a
                 href="https://github.com/sh499y"
                 target="_blank"

@@ -1,3 +1,7 @@
+'use client'
+
+import { useEffect, useRef } from 'react'
+
 import Background from "@/components/Background";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -8,6 +12,8 @@ import Contact from "@/components/Contact";
 import PixelBackground from "../components/PixelBackground";
 import LoadingScreen from "../components/LoadingScreen";
 import LanguageSwitcher from "../components/LanguageSwitcher";
+
+
 
 const jsonLd = {
   "@context": "https://schema.org",
