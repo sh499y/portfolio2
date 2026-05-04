@@ -1,7 +1,3 @@
-'use client'
-
-import { useEffect, useRef } from 'react'
-
 import Background from "@/components/Background";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -12,6 +8,7 @@ import Contact from "@/components/Contact";
 import PixelBackground from "../components/PixelBackground";
 import LoadingScreen from "../components/LoadingScreen";
 import LanguageSwitcher from "../components/LanguageSwitcher";
+import ScrollArrow from "@/components/ScrollArrow";
 
 
 
@@ -29,7 +26,8 @@ const jsonLd = {
 };
 
 export default function Home() {
-  return (
+
+    return (
       <>
           <script
             type="application/ld+json"
@@ -39,7 +37,7 @@ export default function Home() {
           <LanguageSwitcher />
           <PixelBackground />
         <main className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-            <div className="h-screen" />
+            <ScrollArrow />
             <Hero />
             <About />
             <Skills />
